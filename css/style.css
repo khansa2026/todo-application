@@ -1,0 +1,151 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f5fb;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background: #6554c0;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+/* Main Content */
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* Task Form */
+.task-form,
+.task-list {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    color: #5142a5;
+    margin-bottom: 20px;
+}
+
+/* Form Layout */
+form {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+input[type="text"],
+input[type="date"],
+select {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+    flex: 1;
+    min-width: 150px;
+}
+
+/* Buttons */
+button {
+    background: #6554c0;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background: #49399c;
+}
+
+/* Filter Buttons */
+.filters {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+/* Task List */
+ul {
+    list-style: none;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    background: #fafaff;
+    border: 1px solid #eee;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+}
+
+li span:nth-of-type(1) {
+    flex: 1;
+}
+
+/* Priority Labels */
+.priority {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.low {
+    background: #d8f5df;
+    color: #20843a;
+}
+
+.medium {
+    background: #fff0c2;
+    color: #9a6900;
+}
+
+.high {
+    background: #ffdada;
+    color: #c62828;
+}
+
+/* Completed Tasks */
+.completed span:nth-of-type(1) {
+    text-decoration: line-through;
+    color: #999;
+}
+
+/* Footer */
+footer {
+    background: #6554c0;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+}
+
+/* Responsive Design */
+
